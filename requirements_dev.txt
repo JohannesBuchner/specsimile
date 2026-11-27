@@ -6,3 +6,6 @@ corner
 flake8
 coveralls
 pytest-html
+pytest
+hypothesis
+jax
